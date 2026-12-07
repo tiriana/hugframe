@@ -28,12 +28,12 @@
     "*": "prettier --write --ignore-unknown"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.4",
-    "@types/node": "^24.19.2",
+    "@types/node": "^26.6.11",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.9.10",
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.2",
     "typescript": "~7.0.2"
   }
 }
